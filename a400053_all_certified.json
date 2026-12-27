@@ -1,0 +1,511 @@
+[
+  {
+    "a": 1,
+    "R_a": 33,
+    "asymptotic_9a_plus_64": 73,
+    "deficit": -40,
+    "witness_len": 32,
+    "witness_sat_sec": 0.076,
+    "witness_3col": "00221010022101122201002220101121",
+    "unsat_cert": {
+      "nvars": 99,
+      "nclauses": 1173,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 3422 of 4029 lemmas in core using 75351 resolution steps | c 0 RAT lemmas in core; 503 redundant literals in core lemmas | s VERIFIED | c verification time: 0.115 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 2,
+    "R_a": 42,
+    "asymptotic_9a_plus_64": 82,
+    "deficit": -40,
+    "witness_len": 41,
+    "witness_sat_sec": 0.096,
+    "witness_3col": "01011010221011212222222222001022121001100",
+    "unsat_cert": {
+      "nvars": 126,
+      "nclauses": 1429,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 3159 of 4226 lemmas in core using 72550 resolution steps | c 0 RAT lemmas in core; 548 redundant literals in core lemmas | s VERIFIED | c verification time: 0.092 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 3,
+    "R_a": 56,
+    "asymptotic_9a_plus_64": 91,
+    "deficit": -35,
+    "witness_len": 55,
+    "witness_sat_sec": 0.105,
+    "witness_3col": "0101101022101121220220222222222222211201202012112001001",
+    "unsat_cert": {
+      "nvars": 168,
+      "nclauses": 2232,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 11723 of 18436 lemmas in core using 207350 resolution steps | c 0 RAT lemmas in core; 1685 redundant literals in core lemmas | s VERIFIED | c verification time: 0.210 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 4,
+    "R_a": 69,
+    "asymptotic_9a_plus_64": 100,
+    "deficit": -31,
+    "witness_len": 68,
+    "witness_sat_sec": 0.105,
+    "witness_3col": "01100110202210120122002211222222222222222222020022211201120022101101",
+    "unsat_cert": {
+      "nvars": 207,
+      "nclauses": 3150,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 13644 of 20005 lemmas in core using 274332 resolution steps | c 0 RAT lemmas in core; 1992 redundant literals in core lemmas | s VERIFIED | c verification time: 0.227 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 5,
+    "R_a": 81,
+    "asymptotic_9a_plus_64": 109,
+    "deficit": -28,
+    "witness_len": 80,
+    "witness_sat_sec": 0.513,
+    "witness_3col": "01011010221021210200212002022222222222222222222222222112210122020020221210011001",
+    "unsat_cert": {
+      "nvars": 243,
+      "nclauses": 4141,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 33690 of 53463 lemmas in core using 643428 resolution steps | c 0 RAT lemmas in core; 5493 redundant literals in core lemmas | s VERIFIED | c verification time: 0.642 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 6,
+    "R_a": 91,
+    "asymptotic_9a_plus_64": 118,
+    "deficit": -27,
+    "witness_len": 90,
+    "witness_sat_sec": 0.483,
+    "witness_3col": "010110102210112222002220020211210221222222222222222222222222221022220011221100200112112002",
+    "unsat_cert": {
+      "nvars": 273,
+      "nclauses": 5060,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 41020 of 61539 lemmas in core using 843828 resolution steps | c 0 RAT lemmas in core; 7823 redundant literals in core lemmas | s VERIFIED | c verification time: 0.850 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 7,
+    "R_a": 105,
+    "asymptotic_9a_plus_64": 127,
+    "deficit": -22,
+    "witness_len": 104,
+    "witness_sat_sec": 2.701,
+    "witness_3col": "01011010221012210200221001022211212222220222222222222222222222222222222112220110122002012210122020110102",
+    "unsat_cert": {
+      "nvars": 315,
+      "nclauses": 6564,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 80458 of 123614 lemmas in core using 1750326 resolution steps | c 0 RAT lemmas in core; 15008 redundant literals in core lemmas | s VERIFIED | c verification time: 1.813 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 8,
+    "R_a": 115,
+    "asymptotic_9a_plus_64": 136,
+    "deficit": -21,
+    "witness_len": 114,
+    "witness_sat_sec": 1.081,
+    "witness_3col": "010110021010220022221212211021210020022220022222222222222222222222222221222211221010212002220202221221010221011010",
+    "unsat_cert": {
+      "nvars": 345,
+      "nclauses": 7729,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 75558 of 110490 lemmas in core using 1761531 resolution steps | c 0 RAT lemmas in core; 15172 redundant literals in core lemmas | s VERIFIED | c verification time: 1.658 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 9,
+    "R_a": 126,
+    "asymptotic_9a_plus_64": 145,
+    "deficit": -19,
+    "witness_len": 125,
+    "witness_sat_sec": 1.221,
+    "witness_3col": "01100110202202120220112211202202122202202220222222222222222222222222222222222222222222202121121202002220022121121200101121002",
+    "unsat_cert": {
+      "nvars": 378,
+      "nclauses": 9136,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 114212 of 185429 lemmas in core using 2863308 resolution steps | c 0 RAT lemmas in core; 23820 redundant literals in core lemmas | s VERIFIED | c verification time: 2.700 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 10,
+    "R_a": 137,
+    "asymptotic_9a_plus_64": 154,
+    "deficit": -17,
+    "witness_len": 136,
+    "witness_sat_sec": 8.077,
+    "witness_3col": "0101100210102202221221220220201120200102122221211222222222222222222222222222222222222220222200201121020121121222120222202001121220100101",
+    "unsat_cert": {
+      "nvars": 411,
+      "nclauses": 10668,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 155191 of 253213 lemmas in core using 4191796 resolution steps | c 0 RAT lemmas in core; 37599 redundant literals in core lemmas | s VERIFIED | c verification time: 4.319 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 11,
+    "R_a": 147,
+    "asymptotic_9a_plus_64": 163,
+    "deficit": -16,
+    "witness_len": 146,
+    "witness_sat_sec": 7.13,
+    "witness_3col": "01100110202201222211221220011020220022221222221222222222222222222222222222222222222222222222222222222222222121122001122002002222212112200102110010",
+    "unsat_cert": {
+      "nvars": 441,
+      "nclauses": 12157,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 316246 of 509074 lemmas in core using 9182830 resolution steps | c 0 RAT lemmas in core; 101302 redundant literals in core lemmas | s VERIFIED | c verification time: 10.128 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 12,
+    "R_a": 158,
+    "asymptotic_9a_plus_64": 172,
+    "deficit": -14,
+    "witness_len": 157,
+    "witness_sat_sec": 2.367,
+    "witness_3col": "0110011020220022021211222210110021220022021222222122222222222222222222222222222222222222222222222222222222222222122202012201002022101022222212102211202001011",
+    "unsat_cert": {
+      "nvars": 474,
+      "nclauses": 13919,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 265976 of 420177 lemmas in core using 7997158 resolution steps | c 0 RAT lemmas in core; 83585 redundant literals in core lemmas | s VERIFIED | c verification time: 7.721 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 13,
+    "R_a": 168,
+    "asymptotic_9a_plus_64": 181,
+    "deficit": -13,
+    "witness_len": 167,
+    "witness_sat_sec": 15.358,
+    "witness_3col": "01100110202212122220202212001101022122220222212222222222222222222222222222222222222222222222222222222222222222222222222222222020021101002121121222222200200112110020011",
+    "unsat_cert": {
+      "nvars": 504,
+      "nclauses": 15619,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 612875 of 1020584 lemmas in core using 19799507 resolution steps | c 0 RAT lemmas in core; 257319 redundant literals in core lemmas | s VERIFIED | c verification time: 22.053 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 14,
+    "R_a": 178,
+    "asymptotic_9a_plus_64": 190,
+    "deficit": -12,
+    "witness_len": 177,
+    "witness_sat_sec": 5.795,
+    "witness_3col": "011001102022002122221222201100110202222221211222022222222222222222222222222222222222222222222222222222222222222222222222222222222222221211220200112001022222222120010112020010211",
+    "unsat_cert": {
+      "nvars": 534,
+      "nclauses": 17421,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 688299 of 1106474 lemmas in core using 22586696 resolution steps | c 0 RAT lemmas in core; 285219 redundant literals in core lemmas | s VERIFIED | c verification time: 26.167 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 15,
+    "R_a": 189,
+    "asymptotic_9a_plus_64": 199,
+    "deficit": -10,
+    "witness_len": 188,
+    "witness_sat_sec": 19.313,
+    "witness_3col": "01100110202202112221212020022211001102222212122222201222220222222222222222222222222222222222222222222222222222222222212222222222222222222222222020020221012021212210122222220010021211010021",
+    "unsat_cert": {
+      "nvars": 567,
+      "nclauses": 19527,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 1023169 of 1713558 lemmas in core using 32390897 resolution steps | c 0 RAT lemmas in core; 401642 redundant literals in core lemmas | s VERIFIED | c verification time: 37.605 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 16,
+    "R_a": 199,
+    "asymptotic_9a_plus_64": 208,
+    "deficit": -9,
+    "witness_len": 198,
+    "witness_sat_sec": 0.409,
+    "witness_3col": "011001102022121121222220022020110011020221221222212222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222221200202212011002211202222222212002012110021010",
+    "unsat_cert": {
+      "nvars": 597,
+      "nclauses": 21539,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 1162045 of 1835846 lemmas in core using 37856322 resolution steps | c 0 RAT lemmas in core; 451046 redundant literals in core lemmas | s VERIFIED | c verification time: 42.573 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 17,
+    "R_a": 211,
+    "asymptotic_9a_plus_64": 217,
+    "deficit": -6,
+    "witness_len": 210,
+    "witness_sat_sec": 2.752,
+    "witness_3col": "011001102022221202122002122021002102021121202222021222212222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222221211012020211220200202220221212212021001212010021",
+    "unsat_cert": {
+      "nvars": 633,
+      "nclauses": 24101,
+      "uses_w34_forced_units": false,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 1632045 of 2532972 lemmas in core using 54597550 resolution steps | c 0 RAT lemmas in core; 705137 redundant literals in core lemmas | s VERIFIED | c verification time: 66.270 seconds",
+      "cached_from_prior_verified_run": true
+    }
+  },
+  {
+    "a": 18,
+    "R_a": 221,
+    "asymptotic_9a_plus_64": 226,
+    "deficit": -5,
+    "witness_len": 220,
+    "witness_sat_sec": 2.5,
+    "witness_3col": "0110011020221012022220221220211011220012022221220122022220222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222212012220200112002012122222112220200102112200210112",
+    "unsat_cert": {
+      "nvars": 663,
+      "nclauses": 26342,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 7.969,
+      "drat_bytes": 29394338,
+      "drat_mb": 28.033,
+      "drat_sha256": "320ae3fe51067119a30f91bb06878964d67781724fe50c75d4cf4de247b2a505",
+      "drat_trim_sec": 6.591,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 190801 of 273067 lemmas in core using 4850938 resolution steps | c 0 RAT lemmas in core; 59438 redundant literals in core lemmas | s VERIFIED | c verification time: 6.545 seconds"
+    }
+  },
+  {
+    "a": 19,
+    "R_a": 230,
+    "asymptotic_9a_plus_64": 235,
+    "deficit": -5,
+    "witness_len": 229,
+    "witness_sat_sec": 0.926,
+    "witness_3col": "0110011020220012021212222220210021220020011221212212221222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222212102220202120010112022212112202222002121020112100",
+    "unsat_cert": {
+      "nvars": 690,
+      "nclauses": 28428,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 8.312,
+      "drat_bytes": 34064991,
+      "drat_mb": 32.487,
+      "drat_sha256": "6ac6cfd14d8ea32b00bb11ec6ffb041c2eebf859730c61fd5ab057f1b015bb62",
+      "drat_trim_sec": 7.211,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 215202 of 310558 lemmas in core using 5585133 resolution steps | c 0 RAT lemmas in core; 72589 redundant literals in core lemmas | s VERIFIED | c verification time: 7.165 seconds"
+    }
+  },
+  {
+    "a": 20,
+    "R_a": 238,
+    "asymptotic_9a_plus_64": 244,
+    "deficit": -6,
+    "witness_len": 237,
+    "witness_sat_sec": 0.506,
+    "witness_3col": "011001102022021102101222222022021122002001122121202202112222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222221210212220222001011200212211220222200202121020221",
+    "unsat_cert": {
+      "nvars": 714,
+      "nclauses": 30344,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 11.646,
+      "drat_bytes": 45935552,
+      "drat_mb": 43.808,
+      "drat_sha256": "d33484ff1c901dd6cffa33492eec7af39c964897f62103fe022bdc01ed5d9fb1",
+      "drat_trim_sec": 10.831,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 284906 of 394144 lemmas in core using 7517263 resolution steps | c 0 RAT lemmas in core; 104536 redundant literals in core lemmas | s VERIFIED | c verification time: 10.761 seconds"
+    }
+  },
+  {
+    "a": 21,
+    "R_a": 249,
+    "asymptotic_9a_plus_64": 253,
+    "deficit": -4,
+    "witness_len": 248,
+    "witness_sat_sec": 1.263,
+    "witness_3col": "01100110202201220220221122102222101101220220222201222210220222222222222222222222222222222222222222122222222222222222222222222222222222222222222222122222222222222222222222222222222222222222222222222121122012102012200221010222222102012100122010122012",
+    "unsat_cert": {
+      "nvars": 747,
+      "nclauses": 33111,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 13.084,
+      "drat_bytes": 50174210,
+      "drat_mb": 47.85,
+      "drat_sha256": "6905ad706ab891a2626fd0c4a142bf091f9477934b2804d9c2e5828bc144e513",
+      "drat_trim_sec": 12.494,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 320326 of 443569 lemmas in core using 9316622 resolution steps | c 0 RAT lemmas in core; 117228 redundant literals in core lemmas | s VERIFIED | c verification time: 12.447 seconds"
+    }
+  },
+  {
+    "a": 22,
+    "R_a": 258,
+    "asymptotic_9a_plus_64": 262,
+    "deficit": -4,
+    "witness_len": 257,
+    "witness_sat_sec": 5.521,
+    "witness_3col": "01100110202200220222212112202210110102200220222212112222112222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222020020112011020221120122222220022112011020221010220",
+    "unsat_cert": {
+      "nvars": 774,
+      "nclauses": 35452,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 16.717,
+      "drat_bytes": 59513893,
+      "drat_mb": 56.757,
+      "drat_sha256": "32ad6adc952be5b7277f89ff48ba5904ee5051fbcd8dec9243c60ec8d867ed70",
+      "drat_trim_sec": 17.341,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 372554 of 516286 lemmas in core using 10106952 resolution steps | c 0 RAT lemmas in core; 143174 redundant literals in core lemmas | s VERIFIED | c verification time: 17.271 seconds"
+    }
+  },
+  {
+    "a": 23,
+    "R_a": 267,
+    "asymptotic_9a_plus_64": 271,
+    "deficit": -4,
+    "witness_len": 266,
+    "witness_sat_sec": 1.811,
+    "witness_3col": "01100110202222122212200212202100210202112120222200112221222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222020010211020022121121222122020220212011022220112010",
+    "unsat_cert": {
+      "nvars": 801,
+      "nclauses": 37875,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 20.989,
+      "drat_bytes": 67471105,
+      "drat_mb": 64.345,
+      "drat_sha256": "55c914f10334773cdacaf234da6d745a7c251c29eefa6204c200587be13a0d1d",
+      "drat_trim_sec": 21.722,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 429138 of 576962 lemmas in core using 11444147 resolution steps | c 0 RAT lemmas in core; 167573 redundant literals in core lemmas | s VERIFIED | c verification time: 21.674 seconds"
+    }
+  },
+  {
+    "a": 24,
+    "R_a": 279,
+    "asymptotic_9a_plus_64": 280,
+    "deficit": -1,
+    "witness_len": 278,
+    "witness_sat_sec": 5.341,
+    "witness_3col": "01100110202201211210220222200222122201101120220202221210212220222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222021122122022002101122001211022222202102021102122020112",
+    "unsat_cert": {
+      "nvars": 837,
+      "nclauses": 41253,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 18.397,
+      "drat_bytes": 59935693,
+      "drat_mb": 57.159,
+      "drat_sha256": "9cc00661b9679159bd153bf0136db86106e74971a47b712364f1dab549f4063b",
+      "drat_trim_sec": 17.83,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 381375 of 521901 lemmas in core using 10288157 resolution steps | c 0 RAT lemmas in core; 140490 redundant literals in core lemmas | s VERIFIED | c verification time: 17.783 seconds"
+    }
+  },
+  {
+    "a": 25,
+    "R_a": 287,
+    "asymptotic_9a_plus_64": 289,
+    "deficit": -2,
+    "witness_len": 286,
+    "witness_sat_sec": 1.047,
+    "witness_3col": "0110011020220121121022022220022212220110112022020222121021222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222212002202212211201002211020012222221201212001202212100",
+    "unsat_cert": {
+      "nvars": 861,
+      "nclauses": 43563,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 21.2,
+      "drat_bytes": 73588477,
+      "drat_mb": 70.179,
+      "drat_sha256": "8dab4585d0dd3e4626742326f848f73b4ac51005e842060c7d1e06748f8b44fc",
+      "drat_trim_sec": 21.57,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 477076 of 615936 lemmas in core using 12875372 resolution steps | c 0 RAT lemmas in core; 190061 redundant literals in core lemmas | s VERIFIED | c verification time: 21.523 seconds"
+    }
+  },
+  {
+    "a": 26,
+    "R_a": 297,
+    "asymptotic_9a_plus_64": 298,
+    "deficit": -1,
+    "witness_len": 296,
+    "witness_sat_sec": 2.088,
+    "witness_3col": "01100110202201211210220222200222122201101120220202221210212220222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222021122122022002101122001211022222202102021102122020112",
+    "unsat_cert": {
+      "nvars": 891,
+      "nclauses": 46557,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 22.526,
+      "drat_bytes": 75828180,
+      "drat_mb": 72.315,
+      "drat_sha256": "5b6cf618868cbd2ff6dd1395079f453d3c819311976fba20996d471e37ea23ce",
+      "drat_trim_sec": 22.35,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 487492 of 647835 lemmas in core using 13188628 resolution steps | c 0 RAT lemmas in core; 182085 redundant literals in core lemmas | s VERIFIED | c verification time: 22.293 seconds"
+    }
+  },
+  {
+    "a": 27,
+    "R_a": 306,
+    "asymptotic_9a_plus_64": 307,
+    "deficit": -1,
+    "witness_len": 305,
+    "witness_sat_sec": 21.38,
+    "witness_3col": "01100110202201211210220222200222122201101120220202221210212220222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222221122210010021120010012222222222222222222222222222222222222222222222222021122122022002101122001211022222202102021102122020112",
+    "unsat_cert": {
+      "nvars": 918,
+      "nclauses": 49330,
+      "uses_w34_forced_units": true,
+      "cadical_sec": 30.9,
+      "drat_bytes": 103728673,
+      "drat_mb": 98.923,
+      "drat_sha256": "bcfcaa52d85250baaac4bb0d8498e38023e528bbba1fd86564a920cb2788c78e",
+      "drat_trim_sec": 30.984,
+      "drat_trim_verified": true,
+      "drat_trim_summary": "c 636052 of 850556 lemmas in core using 17454156 resolution steps | c 0 RAT lemmas in core; 256482 redundant literals in core lemmas | s VERIFIED | c verification time: 30.936 seconds"
+    }
+  },
+  {
+    "a": 28,
+    "R_a": 316,
+    "asymptotic_9a_plus_64": 316,
+    "deficit": 0,
+    "witness_len": 315,
+    "witness_sat_sec": 3.943,
+    "witness_3col": "011001102022012112102202222002221222011011202202022212112122200222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222221221100100221101222222222222222222222222222222222222222222222222222221200220221221120100221102001222222120121200120221210022",
+    "unsat_cert": null
+  }
+]

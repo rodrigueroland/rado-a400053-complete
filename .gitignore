@@ -1,0 +1,15 @@
+# LaTeX build artifacts
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+rado_a400053_complete.log
+
+# Release archive (attached to GitHub Release & Zenodo)
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
